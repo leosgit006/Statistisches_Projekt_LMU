@@ -1,1 +1,1 @@
-# Statistisches_Projekt_LMU
+# R Homework from Inferenzstatistik 11 Sheet
